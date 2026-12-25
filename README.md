@@ -1,149 +1,167 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=900&color=FFD700&center=true&vCenter=true&width=1000&lines=READY+PLAYER+PANVITHA;AI+ENGINEER;FULL+STACK+DEVELOPER;BUILDING+REAL+WORLD+SOFTWARE;LEVELING+UP+EVERY+DAY" />
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1000&color=B4975A&center=true&vCenter=true&width=850&lines=SOFTWARE+ENGINEERING+STUDENT;AI+%26+FULL+STACK+DEVELOPER;BUILDING+INTELLIGENT+APPLICATIONS;TURNING+IDEAS+INTO+REALITY" alt="Introduction" />
 </p>
 
 <h1 align="center">PANVITHA CHOWDARY</h1>
 
+<h3 align="center">Computer Science Student | AI & Software Development</h3>
+
 <p align="center">
-  AI Engineer • Full Stack Developer • SaaS Builder
+  Interested in building intelligent applications, solving engineering problems, and developing software that makes a difference.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=panvithachowdary&label=PROFILE+VIEWS&color=FFD700&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/panvithachowdary?logo=github&style=for-the-badge&color=FFD700" />
+  <a href="https://github.com/panvithachowdary">
+    <img src="https://img.shields.io/badge/GitHub-Profile-B4975A?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/panvitha-chowdary">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-B4975A?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## PLAYER STATUS
+## ABOUT ME
 
-```yaml
-Player: Panvitha Chowdary
-Class: AI Engineer + Full Stack Developer
-Level: B.Tech CSE
-XP: Building Real-World Applications
+I'm a Computer Science undergraduate interested in software engineering, artificial intelligence, and full-stack development.
 
-Focus:
-  - Artificial Intelligence
-  - Full Stack Development
-  - SaaS Products
+I enjoy taking ideas from concept to implementation, building practical applications, and exploring how AI can improve real-world software.
 
-Learning:
-  - System Design
-  - Backend Architecture
-  - Cloud Technologies
-  - Advanced AI Engineering
-
-Status: ACTIVE
-```
+- Pursuing B.Tech in Computer Science and Engineering.
+- Interested in AI, Generative AI, and software development.
+- Building full-stack applications and exploring AI integrations.
+- Strengthening Data Structures, Algorithms, and backend engineering.
 
 ---
 
-## CURRENT QUESTS
+## TECHNICAL SKILLS
 
-```yaml
-✓ Building scalable AI applications
-✓ Designing modern full stack systems
-✓ Exploring AI integrations
-✓ Strengthening backend engineering skills
-✓ Solving Data Structures and Algorithms problems
-✓ Building production-ready applications
-```
+**Programming Languages**
 
----
-
-
-## 3D CONTRIBUTION GRAPH
-
-<p align="center">
-  <img
-    src="./profile-3d-contrib/profile-green-animate.svg"
-    width="100%"
-    alt="3D GitHub Contribution Graph"
-  />
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,javascript" />
 </p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+**Developer Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+**Areas of Interest**
+
+`Artificial Intelligence` `Generative AI` `LLMs` `AI Agents` `Data Structures & Algorithms` `System Design` `Cloud Technologies`
 
 ---
 
 ## FEATURED PROJECTS
 
+### 01. ResumeAI
 
-### ResumeAI
+**AI-Powered Resume Intelligence Platform**
 
-AI-powered resume intelligence platform featuring ATS analysis, job-description matching, cover letter generation, resume improvement, and interview preparation.
+An AI-powered career assistance platform designed to help candidates improve their job readiness through resume analysis and job-specific recommendations.
 
-**Focus:** `AI` `NLP` `Full Stack` `Career Tech`
+- ATS compatibility analysis.
+- Resume and job description matching.
+- AI-assisted cover letter generation.
+- Resume improvement suggestions.
+- Interview preparation.
 
----
-
-### AlgoVision
-
-Interactive Data Structures and Algorithms visualizer featuring sorting algorithms, graphs, trees, BFS, DFS, Merge Sort, Quick Sort, and algorithm recommendations.
-
-**Focus:** `Algorithms` `Visualization` `JavaScript` `Education`
-
----
-
-### The Gifting Co.
-
-AI-powered personalized gifting platform that recommends thoughtful gifts based on relationship, occasion, interests, budget, and shopping preferences, with real product links and nearby offline store discovery.
-
-**Focus:** `AI` `React` `Node.js` `APIs` `E-Commerce`
-
----
-
-## ACHIEVEMENTS
-
-```text
-[UNLOCKED]
-
-+ Built AI-powered products
-+ Built Full Stack SaaS applications
-+ Integrated LLMs into real projects
-+ Developed production-ready applications
-+ Practiced Data Structures and Algorithms
-+ Explored AI agents and automation
-```
-
----
-
-## GAME LOG
-
-```bash
-[LEVEL UP]
-
-+ Built AI-powered products
-+ Built Full Stack SaaS applications
-+ Integrated LLMs into real projects
-+ Developed and deployed production-ready systems
-
-[CURRENT OBJECTIVES]
-
-> Build impactful software
-> Learn continuously
-> Strengthen engineering skills
-> Ship consistently
-> Reach the next high score
-```
-
----
-
-## CONNECT
-
-<p align="center">
-
-<a href="https://github.com/panvithachowdary">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/panvitha-chowdary">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
+<p>
+  <a href="https://ai-resume-screener-ashen.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-B4975A?style=flat-square" />
+  </a>
+  <a href="https://github.com/panvithachowdary/ai-resume-screener">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-555555?style=flat-square&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
+### 02. AlgoVision
+
+**Interactive Data Structures & Algorithms Visualizer**
+
+An interactive learning platform that makes algorithms and data structures easier to understand through visual demonstrations.
+
+- Sorting algorithm visualization.
+- Graph and tree visualizations.
+- BFS and DFS traversal.
+- Merge Sort and Quick Sort.
+
+<p>
+  <a href="https://dsa-visualizer-zeta-two.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-B4975A?style=flat-square" />
+  </a>
+  <a href="https://github.com/panvithachowdary/dsa-visualizer">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-555555?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 03. The Gifting Co.
+
+**AI-Powered Personalized Gifting Platform**
+
+A personalized gifting platform designed to help users discover thoughtful gifts based on recipient preferences, relationships, occasions, interests, and budget.
+
+- Personalized gift recommendations.
+- Occasion and recipient-based discovery.
+- Product recommendations with shopping links.
+- Nearby offline gift store discovery.
+
+<p>
+  <a href="https://gifting-co-mu.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-B4975A?style=flat-square" />
+  </a>
+  <a href="https://github.com/panvithachowdary/gifting-co">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-555555?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## CURRENTLY EXPLORING
+
+`Generative AI` · `AI Agents` · `LLM Integration` · `Backend Architecture` · `System Design` · `Cloud Technologies`
+
+---
+
+## GITHUB ANALYTICS
+
 <p align="center">
-  <b>BUILD. LEARN. SOLVE. SHIP.</b>
+  <img src="https://github-readme-stats.vercel.app/api?username=panvithachowdary&show_icons=true&hide_border=true&bg_color=F8F6F0&title_color=9B804B&icon_color=B4975A&text_color=454545" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=panvithachowdary&layout=compact&hide_border=true&bg_color=F8F6F0&title_color=9B804B&text_color=454545" height="165" alt="Most Used Languages" />
+</p>
+
+---
+
+## CONNECT WITH ME
+
+<p align="center">
+  <a href="https://linkedin.com/in/panvitha-chowdary">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="38" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/panvithachowdary">
+    <img src="https://skillicons.dev/icons?i=github" width="38" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Building. Learning. Improving.</sub>
 </p>
