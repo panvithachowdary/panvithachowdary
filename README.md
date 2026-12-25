@@ -141,14 +141,6 @@ A personalized gifting platform designed to help users discover thoughtful gifts
 
 ---
 
-## GITHUB ANALYTICS
-
-## GITHUB ANALYTICS
-
-\<p align="center">   \<img     src="[https://github-stats-extended.vercel.app/api?username=panvithachowdary&show_icons=true&hide_border=true&bg_color=F8F6F0&title_color=9B804B&icon_color=B4975A&text_color=454545](https://github-stats-extended.vercel.app/api?username=panvithachowdary\&show_icons=true\&hide_border=true\&bg_color=F8F6F0\&title_color=9B804B\&icon_color=B4975A\&text_color=454545)"     height="170"     alt="GitHub Statistics"   />   \<img     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=panvithachowdary&layout=compact&hide_border=true&bg_color=F8F6F0&title_color=9B804B&text_color=454545](https://github-stats-extended.vercel.app/api/top-langs/?username=panvithachowdary\&layout=compact\&hide_border=true\&bg_color=F8F6F0\&title_color=9B804B\&text_color=454545)"     height="170"     alt="Most Used Languages"   /> \</p>
-
-
----
 
 ## CONNECT WITH ME
 
